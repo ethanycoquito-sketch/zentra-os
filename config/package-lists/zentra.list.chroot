@@ -1,0 +1,9 @@
+live-boot
+systemd-sysv
+kde-plasma-desktop
+sddm
+network-manager
+dolphin
+konsole
+firefox-esr
+sudo
